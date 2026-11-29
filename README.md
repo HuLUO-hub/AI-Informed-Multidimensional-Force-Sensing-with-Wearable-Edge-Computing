@@ -12,6 +12,9 @@ This repository contains supplementary analysis records for the minor revision: 
 - [Data and code availability](DATA_AVAILABILITY.md)
 - [Reproduction guide](REPRODUCIBILITY.md)
 
+- [Anonymous tactile and force examples](examples/README.md)
+- [Repository content review](REPOSITORY_CONTENT_REVIEW.md)
+
 ## Structure
 
 `supplement/`: narrative supplement and frame/window tables.
@@ -26,7 +29,7 @@ This repository contains supplementary analysis records for the minor revision: 
 
 Run `python scripts/verify_evidence.py` from the repository root. This recomputes accuracy summaries and verifies the partition accounting and frame disjointness. It does not retrain models or authenticate acquisition records.
 
-Raw images, force recordings and model checkpoints are not included. Online raw streams were not saved according to the author. Missing online details are visibly marked; no synthetic measurements have been substituted. S1–S6 are analysis aliases and must not be assumed to equal manuscript demographic P1–P6.
+A bounded anonymous image/force sample and one ONNX classifier are included under `examples/` and `models/S1/`; complete recordings and training checkpoints are not included. Online raw streams were not saved according to the author. Missing online details are visibly marked; no synthetic measurements have been substituted. S1–S6 are analysis aliases and must not be assumed to equal manuscript demographic P1–P6.
 
 ## Release status
 

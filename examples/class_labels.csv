@@ -1,0 +1,8 @@
+class_id,class_label
+1,slow_walking
+2,fast_walking
+3,ramp_ascent
+4,ramp_descent
+5,stair_ascent
+6,stair_descent
+7,turning

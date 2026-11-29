@@ -11,3 +11,6 @@ checks/generated/
 *.npz
 *.jpg
 *.mp4
+
+# Explicitly shared bounded demonstration model
+!models/S1/c1_rich16.onnx

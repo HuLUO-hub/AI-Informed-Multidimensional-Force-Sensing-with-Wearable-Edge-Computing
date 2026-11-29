@@ -1,0 +1,28 @@
+{
+  "subject": "S1",
+  "architecture": "C1 four-branch TCN",
+  "parameter_count": 34631,
+  "input_shape": [
+    1,
+    16,
+    24
+  ],
+  "output_shape": [
+    1,
+    7
+  ],
+  "physical_channel_order": [
+    "L_normal_N",
+    "L_shear_N",
+    "R_normal_N",
+    "R_shear_N"
+  ],
+  "window_frames": 24,
+  "stride_frames": 5,
+  "force_units": "N",
+  "model_sha256": "96bed3e7b4f11203e0cae60b51e637eff987d6b761f4c846ab86e6f3033c30fb",
+  "source": "archived personalized chronological refit deployment export",
+  "sample_scope": "demonstration only; early sequence samples may have contributed to training; not an independent test",
+  "continuity": "consecutive archived file indices only; bout continuity and timestamps unavailable",
+  "image_force_alignment": "matched class and file index; not an independent validation of the image-to-force model"
+}

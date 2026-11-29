@@ -1,0 +1,19 @@
+{
+  "image_clips": 2,
+  "pairs_per_clip": 24,
+  "images": 96,
+  "image_dimensions": [
+    400,
+    400
+  ],
+  "force_classes": 7,
+  "force_rows_per_class": 120,
+  "force_rows": 840,
+  "finite_values": true,
+  "class_and_index_aligned": true,
+  "exif_present": false,
+  "inference_windows": 140,
+  "onnx_checker": "passed",
+  "onnx_cpu_inference": "passed",
+  "raw_camera_timestamps_available": false
+}
