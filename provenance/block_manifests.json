@@ -1,0 +1,4298 @@
+[
+  {
+    "subject": "S1",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20261815,
+        "permutation": [
+          5,
+          7,
+          0,
+          3,
+          6,
+          4,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20262824,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          0,
+          7,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20263833,
+        "permutation": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          3,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20264842,
+        "permutation": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20265851,
+        "permutation": [
+          2,
+          3,
+          5,
+          4,
+          7,
+          1,
+          0,
+          6
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20266860,
+        "permutation": [
+          5,
+          4,
+          2,
+          1,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20267869,
+        "permutation": [
+          7,
+          6,
+          0,
+          5,
+          1,
+          2,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 5,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 680,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "5d2ace43e5c49a6dca6e31b6e1da5e54e057f2fbf8cab8f39a89bc4941a7286c",
+      "val": "6d97c739477527670bfe74d711c6d5aa22f294a095b28e2a8eae70f41f95cde3",
+      "test": "c86a94fe5a2606bf3b919d942dd075fc41551a60822623b40d249a6e0aa5a8d6"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S1",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20261815,
+        "permutation": [
+          5,
+          7,
+          0,
+          3,
+          6,
+          4,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 6,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20262824,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          0,
+          7,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 5,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20263833,
+        "permutation": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 4,
+        "training_blocks": [
+          1,
+          2,
+          3
+        ]
+      },
+      "4": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20264842,
+        "permutation": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 4,
+        "training_blocks": [
+          1,
+          2,
+          3
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20265851,
+        "permutation": [
+          2,
+          3,
+          5,
+          4,
+          7,
+          1,
+          0,
+          6
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 7,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20266860,
+        "permutation": [
+          5,
+          4,
+          2,
+          1,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 4,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20267869,
+        "permutation": [
+          7,
+          6,
+          0,
+          5,
+          1,
+          2,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 680,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "f9e303fe2e5a129dcabb5ba5a59d9525d67b20c5182950acfd4b5fd64be626d1",
+      "val": "66a901670d211294542a8cf9d45848365ce6c140385d67717d661e0efc8ff12e",
+      "test": "48fbacaddb46d38b80d104a1dedfcf12abbedaf92979ac285ace2556ca1a068d"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S1",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20261815,
+        "permutation": [
+          5,
+          7,
+          0,
+          3,
+          6,
+          4,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20262824,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          0,
+          7,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 7,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "3": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20263833,
+        "permutation": [
+          1,
+          4,
+          3,
+          2,
+          0
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 1,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          2,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20264842,
+        "permutation": [
+          2,
+          4,
+          3,
+          1,
+          0
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 2,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20265851,
+        "permutation": [
+          2,
+          3,
+          5,
+          4,
+          7,
+          1,
+          0,
+          6
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20266860,
+        "permutation": [
+          5,
+          4,
+          2,
+          1,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20267869,
+        "permutation": [
+          7,
+          6,
+          0,
+          5,
+          1,
+          2,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 680,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "1f7a36f15b8ce40e92120fcce45baca80eee13fcc341b049e362ef1a6b470bc8",
+      "val": "406acb6c7561755fc9a7e7bc565fa1d142ab34800fd095890c22c894ca3b2184",
+      "test": "7bec8648ba630d0140fd0bfffd1454fc7f6e666881be23b2bd8bbae4ea27bdd4"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S2",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20271822,
+        "permutation": [
+          5,
+          6,
+          4,
+          0,
+          3,
+          2,
+          7,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 5,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1002,
+        "complete_blocks": 6,
+        "permutation_seed": 20272831,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "3": {
+        "effective_frames": 924,
+        "complete_blocks": 6,
+        "permutation_seed": 20273840,
+        "permutation": [
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 5,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20274849,
+        "permutation": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "5": {
+        "effective_frames": 1000,
+        "complete_blocks": 6,
+        "permutation_seed": 20275858,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "6": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20276867,
+        "permutation": [
+          3,
+          4,
+          1,
+          0,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 3,
+        "training_blocks": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1171,
+        "complete_blocks": 8,
+        "permutation_seed": 20277876,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          1,
+          4,
+          0,
+          7
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 640,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 80,
+        "3": 80,
+        "4": 80,
+        "5": 80,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "1c63c7ab48a7de86c898734653336ad52cfcece5a2f1862ecb507f13a5221f36",
+      "val": "d2d2cbd3fb77351e7ae49016f3ce7b358fe87fd4775466cd9b6c097cdf3105eb",
+      "test": "0d2619ccf72514d086cd698b81e728664fd39bd8596f5a6c8bc4e12c91a613aa"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S2",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20271822,
+        "permutation": [
+          5,
+          6,
+          4,
+          0,
+          3,
+          2,
+          7,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1002,
+        "complete_blocks": 6,
+        "permutation_seed": 20272831,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "3": {
+        "effective_frames": 924,
+        "complete_blocks": 6,
+        "permutation_seed": 20273840,
+        "permutation": [
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "4": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20274849,
+        "permutation": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1000,
+        "complete_blocks": 6,
+        "permutation_seed": 20275858,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20276867,
+        "permutation": [
+          3,
+          4,
+          1,
+          0,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "7": {
+        "effective_frames": 1171,
+        "complete_blocks": 8,
+        "permutation_seed": 20277876,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          1,
+          4,
+          0,
+          7
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 640,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 80,
+        "3": 80,
+        "4": 80,
+        "5": 80,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "385bdc77b31bbd64b9cbf6501f742d4710e48be79e0126f7f167c247abbc9fb8",
+      "val": "2005f307d1beb6ca5de62da6f2b74d7c21ff7f9325b68bb79f56300ec79276f3",
+      "test": "18119a849167844650ba8abac7066b1c1d33a3c159fc91407a196acb6ac9b1ca"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S2",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20271822,
+        "permutation": [
+          5,
+          6,
+          4,
+          0,
+          3,
+          2,
+          7,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1002,
+        "complete_blocks": 6,
+        "permutation_seed": 20272831,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "3": {
+        "effective_frames": 924,
+        "complete_blocks": 6,
+        "permutation_seed": 20273840,
+        "permutation": [
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          4,
+          5
+        ]
+      },
+      "4": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20274849,
+        "permutation": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "5": {
+        "effective_frames": 1000,
+        "complete_blocks": 6,
+        "permutation_seed": 20275858,
+        "permutation": [
+          0,
+          2,
+          1,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20276867,
+        "permutation": [
+          3,
+          4,
+          1,
+          0,
+          5,
+          2
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1171,
+        "complete_blocks": 8,
+        "permutation_seed": 20277876,
+        "permutation": [
+          2,
+          5,
+          3,
+          6,
+          1,
+          4,
+          0,
+          7
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 640,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 80,
+        "3": 80,
+        "4": 80,
+        "5": 80,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "3522792e32736c08ecaddf97558671762342b132a0ecfb2847ad1e1645e755d8",
+      "val": "3303ed0d6a5f2708013e02a98248505986cb49ac3b61120a53f53785af97cfbf",
+      "test": "7b3b039e60a5d1347a705971a205fdd2dc7b4097d4162a9150633a8b06c94615"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S3",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20281829,
+        "permutation": [
+          3,
+          6,
+          2,
+          1,
+          7,
+          0,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1197,
+        "complete_blocks": 8,
+        "permutation_seed": 20282838,
+        "permutation": [
+          5,
+          7,
+          6,
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20283847,
+        "permutation": [
+          2,
+          0,
+          4,
+          3,
+          5,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "4": {
+        "effective_frames": 781,
+        "complete_blocks": 5,
+        "permutation_seed": 20284856,
+        "permutation": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3
+        ]
+      },
+      "5": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20285865,
+        "permutation": [
+          2,
+          5,
+          0,
+          3,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 1041,
+        "complete_blocks": 7,
+        "permutation_seed": 20286874,
+        "permutation": [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          5,
+          6
+        ]
+      },
+      "7": {
+        "effective_frames": 1015,
+        "complete_blocks": 7,
+        "permutation_seed": 20287883,
+        "permutation": [
+          2,
+          5,
+          0,
+          6,
+          1,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 120,
+        "4": 60,
+        "5": 80,
+        "6": 100,
+        "7": 100
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "7460257d18c2f8bd6110cdc17b5c84fbdc8e91abb831b48a76a50c921a1408c5",
+      "val": "2dbdc844535e940de5481aee8d262ef69f8268e2527b6e4238d13085c14a8157",
+      "test": "94828f380a9776e6dee2a1a8d29533c3300a4ec9c980be901660bc441714f08a"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S3",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20281829,
+        "permutation": [
+          3,
+          6,
+          2,
+          1,
+          7,
+          0,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 7,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "2": {
+        "effective_frames": 1197,
+        "complete_blocks": 8,
+        "permutation_seed": 20282838,
+        "permutation": [
+          5,
+          7,
+          6,
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "3": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20283847,
+        "permutation": [
+          2,
+          0,
+          4,
+          3,
+          5,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "4": {
+        "effective_frames": 781,
+        "complete_blocks": 5,
+        "permutation_seed": 20284856,
+        "permutation": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 1,
+        "training_blocks": [
+          2,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20285865,
+        "permutation": [
+          2,
+          5,
+          0,
+          3,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "6": {
+        "effective_frames": 1041,
+        "complete_blocks": 7,
+        "permutation_seed": 20286874,
+        "permutation": [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 0,
+        "training_blocks": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "7": {
+        "effective_frames": 1015,
+        "complete_blocks": 7,
+        "permutation_seed": 20287883,
+        "permutation": [
+          2,
+          5,
+          0,
+          6,
+          1,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 120,
+        "4": 60,
+        "5": 80,
+        "6": 100,
+        "7": 100
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "ee5ed34196507fbe8a8c9742ad42c246869335b183980cf1a3b04c50db869f13",
+      "val": "edb16178e18e59112d57a353c7cb66ed8f8411be312f405c7dad409f4747c359",
+      "test": "bc1417e03cd1ae470baf35f4e858f45a67a53ff41efe9fe68149917e5d9779a1"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S3",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20281829,
+        "permutation": [
+          3,
+          6,
+          2,
+          1,
+          7,
+          0,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 0,
+        "test_block": 2,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1197,
+        "complete_blocks": 8,
+        "permutation_seed": 20282838,
+        "permutation": [
+          5,
+          7,
+          6,
+          4,
+          1,
+          0,
+          3,
+          2
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 0,
+        "test_block": 6,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20283847,
+        "permutation": [
+          2,
+          0,
+          4,
+          3,
+          5,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 7,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "4": {
+        "effective_frames": 781,
+        "complete_blocks": 5,
+        "permutation_seed": 20284856,
+        "permutation": [
+          2,
+          1,
+          3,
+          4,
+          0
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 2,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 872,
+        "complete_blocks": 6,
+        "permutation_seed": 20285865,
+        "permutation": [
+          2,
+          5,
+          0,
+          3,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 1041,
+        "complete_blocks": 7,
+        "permutation_seed": 20286874,
+        "permutation": [
+          4,
+          0,
+          3,
+          2,
+          1,
+          6,
+          5
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 6,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1015,
+        "complete_blocks": 7,
+        "permutation_seed": 20287883,
+        "permutation": [
+          2,
+          5,
+          0,
+          6,
+          1,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 120,
+        "4": 60,
+        "5": 80,
+        "6": 100,
+        "7": 100
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "35fa6d5259fe1ffe1c2191b58bfbb2dc8408fe8b29de2be4e099ac6be7dbbcbf",
+      "val": "f448e098847040354d17efa1e25d148ca35cb84a642ac85df92859b938327787",
+      "test": "21dba2767c26c70ed5f889992e7d8f069d75f2b6b289f2e2e47fb80f2e43cba3"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S4",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20291836,
+        "permutation": [
+          6,
+          2,
+          3,
+          1,
+          0,
+          5,
+          7,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20292845,
+        "permutation": [
+          7,
+          0,
+          3,
+          6,
+          2,
+          5,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "3": {
+        "effective_frames": 989,
+        "complete_blocks": 6,
+        "permutation_seed": 20293854,
+        "permutation": [
+          1,
+          3,
+          2,
+          4,
+          0,
+          5
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "4": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20294863,
+        "permutation": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3
+        ]
+      },
+      "5": {
+        "effective_frames": 1100,
+        "complete_blocks": 7,
+        "permutation_seed": 20295872,
+        "permutation": [
+          5,
+          6,
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 5,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 1028,
+        "complete_blocks": 7,
+        "permutation_seed": 20296881,
+        "permutation": [
+          4,
+          5,
+          0,
+          6,
+          1,
+          2,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20297890,
+        "permutation": [
+          4,
+          5,
+          3,
+          2,
+          0,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 80,
+        "4": 60,
+        "5": 100,
+        "6": 100,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "00326e66ba5b3c4c48d0d9df6f2498d982da6b7ed833bf940d89bf336f4e3376",
+      "val": "9456a79925ea587e0c229200861f294f75c42a35c8d1f9357f841c4ad1c0dde3",
+      "test": "9821c2aa9fdb519a0af7c281b6b3097c46e5dc7b6a5005565d4bdb0514aaba93"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S4",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20291836,
+        "permutation": [
+          6,
+          2,
+          3,
+          1,
+          0,
+          5,
+          7,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 2,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20292845,
+        "permutation": [
+          7,
+          0,
+          3,
+          6,
+          2,
+          5,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 989,
+        "complete_blocks": 6,
+        "permutation_seed": 20293854,
+        "permutation": [
+          1,
+          3,
+          2,
+          4,
+          0,
+          5
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 3,
+        "training_blocks": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "4": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20294863,
+        "permutation": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1100,
+        "complete_blocks": 7,
+        "permutation_seed": 20295872,
+        "permutation": [
+          5,
+          6,
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 1028,
+        "complete_blocks": 7,
+        "permutation_seed": 20296881,
+        "permutation": [
+          4,
+          5,
+          0,
+          6,
+          1,
+          2,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 1,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20297890,
+        "permutation": [
+          4,
+          5,
+          3,
+          2,
+          0,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 5,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 80,
+        "4": 60,
+        "5": 100,
+        "6": 100,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "13cd561cef7f16d49e8637f7021ee458972bc25a932ab1338c9a1bd4ed3a2c53",
+      "val": "639bee3a6fa232743845a22fa6f5a3883ffb4834d43b2f0110e3cc4e9d04b9dd",
+      "test": "137a054d3618137553cad76a01f45e83c573aa9f8717c1d2face15eacd6f0044"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S4",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20291836,
+        "permutation": [
+          6,
+          2,
+          3,
+          1,
+          0,
+          5,
+          7,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 5,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20292845,
+        "permutation": [
+          7,
+          0,
+          3,
+          6,
+          2,
+          5,
+          1,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 5,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 989,
+        "complete_blocks": 6,
+        "permutation_seed": 20293854,
+        "permutation": [
+          1,
+          3,
+          2,
+          4,
+          0,
+          5
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 5,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 859,
+        "complete_blocks": 5,
+        "permutation_seed": 20294863,
+        "permutation": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 1,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1100,
+        "complete_blocks": 7,
+        "permutation_seed": 20295872,
+        "permutation": [
+          5,
+          6,
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 1028,
+        "complete_blocks": 7,
+        "permutation_seed": 20296881,
+        "permutation": [
+          4,
+          5,
+          0,
+          6,
+          1,
+          2,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20297890,
+        "permutation": [
+          4,
+          5,
+          3,
+          2,
+          0,
+          7,
+          1,
+          6
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 7,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 700,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 80,
+        "4": 60,
+        "5": 100,
+        "6": 100,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "99df1dbfd9fd44a4114b5f23a72e3257eb6d7322523042177356e850cd989879",
+      "val": "5f51a84839d1c4f925b07d76d9a7be37c036838b1b810b837de4ac6d9edd2a63",
+      "test": "d9a3dcc95b1ac7cd8c2de18013c0ac53b5edb240d24015db10a5d701d596a8eb"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S5",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20301843,
+        "permutation": [
+          0,
+          2,
+          1,
+          6,
+          7,
+          3,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1132,
+        "complete_blocks": 7,
+        "permutation_seed": 20302852,
+        "permutation": [
+          0,
+          1,
+          2,
+          6,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 6,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "3": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20303861,
+        "permutation": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          3,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 807,
+        "complete_blocks": 5,
+        "permutation_seed": 20304870,
+        "permutation": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 1,
+        "training_blocks": [
+          2,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20305879,
+        "permutation": [
+          3,
+          5,
+          0,
+          7,
+          6,
+          4,
+          2,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 7,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20306888,
+        "permutation": [
+          0,
+          4,
+          3,
+          2,
+          5,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20307897,
+        "permutation": [
+          7,
+          0,
+          6,
+          3,
+          5,
+          2,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 660,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 100,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "4dc11e9b374172d0137e8ce3407d5267efc6b24d27ecd7bd775221bcea877c3a",
+      "val": "a03a20c9d048edb7349603cd6597f3f9823590fad092d35091e5f3ea40d72570",
+      "test": "9791ab4d8121d021c8f34af8d162d15c0c6449eb3461c8f382b8b48a5c61b547"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S5",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20301843,
+        "permutation": [
+          0,
+          2,
+          1,
+          6,
+          7,
+          3,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 7,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "2": {
+        "effective_frames": 1132,
+        "complete_blocks": 7,
+        "permutation_seed": 20302852,
+        "permutation": [
+          0,
+          1,
+          2,
+          6,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "3": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20303861,
+        "permutation": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "4": {
+        "effective_frames": 807,
+        "complete_blocks": 5,
+        "permutation_seed": 20304870,
+        "permutation": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 3,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20305879,
+        "permutation": [
+          3,
+          5,
+          0,
+          7,
+          6,
+          4,
+          2,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 6,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20306888,
+        "permutation": [
+          0,
+          4,
+          3,
+          2,
+          5,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20307897,
+        "permutation": [
+          7,
+          0,
+          6,
+          3,
+          5,
+          2,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 660,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 100,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "0497ebb2e0295da13a86c1c82093d2fe256f1e5442883bfad46099e2b1fdfc07",
+      "val": "e061b91464a2058b50459cf6058e931094a61d69c03e3592308208a84a404dac",
+      "test": "c7bda89b5cb89f87017aff7a224133080d9131a2111d889ea9e4ea1a84dc9b82"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S5",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20301843,
+        "permutation": [
+          0,
+          2,
+          1,
+          6,
+          7,
+          3,
+          5,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1132,
+        "complete_blocks": 7,
+        "permutation_seed": 20302852,
+        "permutation": [
+          0,
+          1,
+          2,
+          6,
+          5,
+          3,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "3": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20303861,
+        "permutation": [
+          2,
+          4,
+          0,
+          1,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4
+        ]
+      },
+      "4": {
+        "effective_frames": 807,
+        "complete_blocks": 5,
+        "permutation_seed": 20304870,
+        "permutation": [
+          1,
+          4,
+          2,
+          0,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 1,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          3,
+          4
+        ]
+      },
+      "5": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20305879,
+        "permutation": [
+          3,
+          5,
+          0,
+          7,
+          6,
+          4,
+          2,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "6": {
+        "effective_frames": 963,
+        "complete_blocks": 6,
+        "permutation_seed": 20306888,
+        "permutation": [
+          0,
+          4,
+          3,
+          2,
+          5,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 1,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          2,
+          4,
+          5
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20307897,
+        "permutation": [
+          7,
+          0,
+          6,
+          3,
+          5,
+          2,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 2,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 660,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 100,
+        "3": 60,
+        "4": 60,
+        "5": 120,
+        "6": 80,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "3773373c208ddcd0081699d532a56462055e3e8b0ccbc25f8847950e3c46724c",
+      "val": "e29dce3f71f74aa2c00b88791b2fdc7e2d003f3220c9e445d45338d7422a9103",
+      "test": "283a3c3ba4d201256e4a0ddc41fa51adcd7e46a2a3fb7d860ffc62b2647914f2"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S6",
+    "repeat": "R1",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20311850,
+        "permutation": [
+          6,
+          7,
+          4,
+          0,
+          5,
+          3,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 6,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20312859,
+        "permutation": [
+          1,
+          2,
+          0,
+          3,
+          7,
+          5,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 1145,
+        "complete_blocks": 7,
+        "permutation_seed": 20313868,
+        "permutation": [
+          6,
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 1,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "4": {
+        "effective_frames": 1184,
+        "complete_blocks": 8,
+        "permutation_seed": 20314877,
+        "permutation": [
+          2,
+          3,
+          7,
+          0,
+          5,
+          1,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 0,
+        "test_block": 2,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "5": {
+        "effective_frames": 1080,
+        "complete_blocks": 7,
+        "permutation_seed": 20315886,
+        "permutation": [
+          0,
+          3,
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20316895,
+        "permutation": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 3,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20317904,
+        "permutation": [
+          5,
+          6,
+          3,
+          2,
+          7,
+          0,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 0,
+        "validation_position_after_modulo": 3,
+        "validation_block": 2,
+        "test_block": 5,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 740,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 100,
+        "4": 120,
+        "5": 100,
+        "6": 60,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "59052e106e02279d8ab2d23a7b5d810d067fa6721941013114eac8580cc7d935",
+      "val": "941e4ebedbcf506ec4c01403a30801f95bb4bbb880c47615c2794d71ef32327e",
+      "test": "7dd07c8fa4913519ac3edb81a13bc4ee86d1194c80cb6e88aaf328293156b087"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S6",
+    "repeat": "R2",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20311850,
+        "permutation": [
+          6,
+          7,
+          4,
+          0,
+          5,
+          3,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20312859,
+        "permutation": [
+          1,
+          2,
+          0,
+          3,
+          7,
+          5,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 7,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "3": {
+        "effective_frames": 1145,
+        "complete_blocks": 7,
+        "permutation_seed": 20313868,
+        "permutation": [
+          6,
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 2,
+        "training_blocks": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      "4": {
+        "effective_frames": 1184,
+        "complete_blocks": 8,
+        "permutation_seed": 20314877,
+        "permutation": [
+          2,
+          3,
+          7,
+          0,
+          5,
+          1,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7
+        ]
+      },
+      "5": {
+        "effective_frames": 1080,
+        "complete_blocks": 7,
+        "permutation_seed": 20315886,
+        "permutation": [
+          0,
+          3,
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 5,
+        "test_block": 3,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "6": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20316895,
+        "permutation": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 0,
+        "test_block": 2,
+        "training_blocks": [
+          1,
+          3,
+          4
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20317904,
+        "permutation": [
+          5,
+          6,
+          3,
+          2,
+          7,
+          0,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 1,
+        "validation_position_after_modulo": 4,
+        "validation_block": 7,
+        "test_block": 6,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 740,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 100,
+        "4": 120,
+        "5": 100,
+        "6": 60,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "178eeb3069b1c88229d4be13e6bf7fe6113aa39324803ab361388203c071016a",
+      "val": "71e641553d4a41427367d4f92e88013e88fae7a914293a1b46f17049cd7daa93",
+      "test": "b643e151af674791385a71d4b4f8ed6eb437492603b01a388d3fefc545873e31"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  },
+  {
+    "subject": "S6",
+    "repeat": "R3",
+    "state_assignments": {
+      "1": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20311850,
+        "permutation": [
+          6,
+          7,
+          4,
+          0,
+          5,
+          3,
+          1,
+          2
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 3,
+        "test_block": 4,
+        "training_blocks": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7
+        ]
+      },
+      "2": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20312859,
+        "permutation": [
+          1,
+          2,
+          0,
+          3,
+          7,
+          5,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 5,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "3": {
+        "effective_frames": 1145,
+        "complete_blocks": 7,
+        "permutation_seed": 20313868,
+        "permutation": [
+          6,
+          2,
+          0,
+          1,
+          5,
+          4,
+          3
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 4,
+        "test_block": 0,
+        "training_blocks": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "4": {
+        "effective_frames": 1184,
+        "complete_blocks": 8,
+        "permutation_seed": 20314877,
+        "permutation": [
+          2,
+          3,
+          7,
+          0,
+          5,
+          1,
+          4,
+          6
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 1,
+        "test_block": 7,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "5": {
+        "effective_frames": 1080,
+        "complete_blocks": 7,
+        "permutation_seed": 20315886,
+        "permutation": [
+          0,
+          3,
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 6,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "6": {
+        "effective_frames": 820,
+        "complete_blocks": 5,
+        "permutation_seed": 20316895,
+        "permutation": [
+          4,
+          2,
+          1,
+          3,
+          0
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 0,
+        "validation_block": 4,
+        "test_block": 1,
+        "training_blocks": [
+          0,
+          2,
+          3
+        ]
+      },
+      "7": {
+        "effective_frames": 1200,
+        "complete_blocks": 8,
+        "permutation_seed": 20317904,
+        "permutation": [
+          5,
+          6,
+          3,
+          2,
+          7,
+          0,
+          4,
+          1
+        ],
+        "test_position_after_modulo": 2,
+        "validation_position_after_modulo": 5,
+        "validation_block": 0,
+        "test_block": 3,
+        "training_blocks": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "window_counts": {
+      "train": 740,
+      "val": 140,
+      "test": 140
+    },
+    "class_counts": {
+      "train": {
+        "1": 120,
+        "2": 120,
+        "3": 100,
+        "4": 120,
+        "5": 100,
+        "6": 60,
+        "7": 120
+      },
+      "val": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      },
+      "test": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20
+      }
+    },
+    "record_hashes": {
+      "train": "0e021f0c2f4e3423b27f2624912a1d53167e4f97e9c3b31e458e10692932e04b",
+      "val": "733602c938e9bfb950ff472ec01955823d76baaf257af2085392d5898b53f134",
+      "test": "57ede92a9cd2de678d501264ba53dbb761140871fa564176d997b08bec602ae8"
+    },
+    "raw_frame_intersections": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "block_geometry": {
+      "assignment_unit": "complete temporal block within each subject and gait class",
+      "permutation_seed": 20260806,
+      "block_span_frames": 144,
+      "usable_frames_per_block": 120,
+      "purged_gap_frames": 24,
+      "window_size_frames": 24,
+      "window_stride_frames": 5,
+      "minimum_complete_blocks_per_subject_class": 5,
+      "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+      "test_blocks_distinct_across_repeats": true,
+      "validation_blocks_distinct_across_repeats": true,
+      "windows_created_after_block_assignment": true
+    },
+    "test_values_loaded_during_training": false
+  }
+]

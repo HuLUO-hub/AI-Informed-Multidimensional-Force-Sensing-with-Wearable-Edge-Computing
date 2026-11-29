@@ -1,0 +1,94 @@
+{
+  "protocol_name": "C1 strict repeated purged-block supplemental bilateral shear-only ablation",
+  "protocol_version": "3.1-supplement",
+  "locked_date": "2026-09-26",
+  "status": "locked_before_training",
+  "parent_protocol_sha256": "7d3a4b4701a786711ac02e471ed4afba5b0145b3534c43bb678429d936322652",
+  "scientific_question": "How well do bilateral shear inputs alone classify the seven gait tasks under the exact strict repeated-block protocol?",
+  "variants": {
+    "shear_bilateral": [
+      1,
+      3
+    ]
+  },
+  "physical_channel_order": [
+    "left_pressure",
+    "left_shear",
+    "right_pressure",
+    "right_shear"
+  ],
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "repeats": [
+    {
+      "name": "R1",
+      "outer_test_position": 0,
+      "outer_validation_position": 3,
+      "initialization_seed": 31001
+    },
+    {
+      "name": "R2",
+      "outer_test_position": 1,
+      "outer_validation_position": 4,
+      "initialization_seed": 32001
+    },
+    {
+      "name": "R3",
+      "outer_test_position": 2,
+      "outer_validation_position": 5,
+      "initialization_seed": 33001
+    }
+  ],
+  "split": {
+    "assignment_unit": "complete temporal block within each subject and gait class",
+    "permutation_seed": 20260806,
+    "block_span_frames": 144,
+    "usable_frames_per_block": 120,
+    "purged_gap_frames": 24,
+    "window_size_frames": 24,
+    "window_stride_frames": 5,
+    "minimum_complete_blocks_per_subject_class": 5,
+    "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+    "test_blocks_distinct_across_repeats": true,
+    "validation_blocks_distinct_across_repeats": true,
+    "windows_created_after_block_assignment": true
+  },
+  "training": {
+    "architecture": "C1 four_branch_tcn",
+    "parameter_count": 34631,
+    "feature_mode": "rich16",
+    "normalization_fit": "training blocks only",
+    "selection_metric": "validation macro-F1",
+    "maximum_epochs": 100,
+    "early_stopping_patience": 20,
+    "test_used_for_model_selection": false,
+    "train_validation_refit": false,
+    "paired_initialization_and_batch_order_with_parent_variants": true
+  },
+  "testing_gate": {
+    "rule": "No test inference until all 18 shear-only validation-selected checkpoints exist and pass the integrity audit",
+    "expected_checkpoints": 18,
+    "post_test_tuning_allowed": false
+  },
+  "execution": {
+    "parallel_shards": 3,
+    "sharding_unit": "subject-by-repeat cell",
+    "scientific_effect": "scheduling only; every run has the same deterministic seed and split as the parent full/pressure/unilateral conditions"
+  },
+  "statistics": {
+    "independent_unit": "subject",
+    "subject_count": 6,
+    "within_subject_aggregation": "mean across the same three predefined repeats",
+    "primary_new_contrast": "full - shear_bilateral (incremental pressure value)",
+    "descriptive_comparison": "pressure_bilateral versus shear_bilateral",
+    "seeds_or_repeats_counted_as_independent_samples": false,
+    "multiplicity_note": "The shear-only extension is analyzed jointly with the parent predefined contrasts; adjusted results and exact comparison family are reported explicitly."
+  },
+  "interpretation_constraint": "A shear-only result quantifies classification information in bilateral shear inputs; it does not establish a physiological mechanism."
+}

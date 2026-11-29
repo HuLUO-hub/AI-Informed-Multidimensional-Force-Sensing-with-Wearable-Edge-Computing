@@ -1,0 +1,52 @@
+model:
+  architecture: four_branch_tcn
+  in_channels: 16
+  tcn_channels:
+  - 16
+  - 32
+  kernel_size: 3
+  dropout: 0.1
+  pooling: mean
+  num_classes: 7
+  multi_task: false
+training:
+  batch_size: 64
+  epochs: 100
+  early_stopping_patience: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  label_smoothing: 0.05
+  class_weighting: sqrt_inverse
+  scheduler: none
+  num_workers: 0
+  device: cuda
+  seed: 42
+  deterministic: true
+data:
+  root: data/private
+  subjects:
+  - S1
+  - S2
+  - S3
+  - S4
+  - S5
+  - S6
+  split_strategy: chronological_purged
+  window_size: 24
+  stride: 5
+  max_frames_per_state: 1200
+  train_ratio: 0.7
+  val_ratio: 0.15
+  purge_frames: 23
+  feature_mode: rich16
+  scalar_cache_dir: data/private/.force_scalar_cache
+  train_augmentation:
+    enabled: false
+  exclude_tail_from:
+    S2:
+      '5': 1000
+    S4:
+      '5': 1100
+output:
+  save_dir: runs/c1_validation

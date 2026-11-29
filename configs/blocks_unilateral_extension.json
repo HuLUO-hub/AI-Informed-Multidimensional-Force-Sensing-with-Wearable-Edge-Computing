@@ -1,0 +1,116 @@
+{
+  "protocol_name": "C1 frozen-protocol supplemental single-foot modality ablation",
+  "protocol_version": "3.2-supplement",
+  "locked_date": "2026-10-03",
+  "status": "locked_before_training",
+  "scientific_questions": {
+    "scope": "Complete the 3-by-3 force-modality and side matrix without retuning.",
+    "new_contrasts": [
+      "left_full - left_pressure",
+      "left_full - left_shear",
+      "right_full - right_pressure",
+      "right_full - right_shear",
+      "pressure_bilateral - mean(left_pressure,right_pressure)",
+      "shear_bilateral - mean(left_shear,right_shear)"
+    ]
+  },
+  "variants": {
+    "left_pressure": [
+      0
+    ],
+    "left_shear": [
+      1
+    ],
+    "right_pressure": [
+      2
+    ],
+    "right_shear": [
+      3
+    ]
+  },
+  "physical_channel_order": [
+    "left_pressure",
+    "left_shear",
+    "right_pressure",
+    "right_shear"
+  ],
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "repeats": [
+    {
+      "name": "R1",
+      "outer_test_position": 0,
+      "outer_validation_position": 3,
+      "initialization_seed": 31001
+    },
+    {
+      "name": "R2",
+      "outer_test_position": 1,
+      "outer_validation_position": 4,
+      "initialization_seed": 32001
+    },
+    {
+      "name": "R3",
+      "outer_test_position": 2,
+      "outer_validation_position": 5,
+      "initialization_seed": 33001
+    }
+  ],
+  "split": {
+    "assignment_unit": "complete temporal block within each subject and gait class",
+    "permutation_seed": 20260806,
+    "block_span_frames": 144,
+    "usable_frames_per_block": 120,
+    "purged_gap_frames": 24,
+    "window_size_frames": 24,
+    "window_stride_frames": 5,
+    "minimum_complete_blocks_per_subject_class": 5,
+    "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+    "test_blocks_distinct_across_repeats": true,
+    "validation_blocks_distinct_across_repeats": true,
+    "windows_created_after_block_assignment": true
+  },
+  "training": {
+    "architecture": "C1 four_branch_tcn",
+    "parameter_count": 34631,
+    "feature_mode": "rich16",
+    "normalization_fit": "training blocks only",
+    "selection_metric": "validation macro-F1",
+    "maximum_epochs": 100,
+    "early_stopping_patience": 20,
+    "test_used_for_model_selection": false,
+    "train_validation_refit": false,
+    "paired_initialization_and_batch_order_across_variants": true
+  },
+  "testing_gate": {
+    "rule": "All 72 supplemental validation-selected checkpoints must be complete and pass audit before supplemental test inference.",
+    "expected_checkpoints": 72,
+    "post_test_tuning_allowed": false
+  },
+  "execution": {
+    "parallel_shards": 3,
+    "sharding_unit": "subject-by-repeat cell; all four new variants stay together",
+    "scientific_effect": "Scheduling only; original training code, seed, data partition, optimizer and architecture retained."
+  },
+  "statistics": {
+    "independent_unit": "subject",
+    "subject_count": 6,
+    "within_subject_aggregation": "mean across three predefined repeats",
+    "primary_endpoint": "accuracy",
+    "additional_descriptive_endpoint": "macro_f1",
+    "existing_contrast_family": "Preserve the original three comparisons and their Holm-adjusted results.",
+    "new_exploratory_contrast_family": "Six contrasts listed in scientific_questions; Holm across all six accuracy comparisons.",
+    "sensitivity": "Also report Holm correction across the union of the three existing and six new comparisons.",
+    "inference": "Two-sided paired exact Wilcoxon; enumerate sign assignments with average ranks to handle ties and zeros; exact mean sign-flip also reported.",
+    "uncertainty": "Mean paired differences and descriptive 95% Student-t intervals across six subjects; no extra independent participants from repeats."
+  },
+  "interpretation_constraint": "Supplemental exploratory completion on already inspected outer blocks; not an independent prospective confirmatory experiment. No claims of physiological synergy or mechanism.",
+  "parent_protocol_sha256": "7d3a4b4701a786711ac02e471ed4afba5b0145b3534c43bb678429d936322652",
+  "prior_evidence_visibility": "The five-condition test outcomes and older nine-condition chronological results were known before this extension. All settings are inherited; new outcomes must not drive tuning."
+}

@@ -1,0 +1,70 @@
+{
+  "subject_specific": {
+    "n": 964,
+    "correct": 899,
+    "mean": 93.27897584938368,
+    "sd": 4.0787488059704335
+  },
+  "loso": {
+    "n": 7986,
+    "correct": 3330,
+    "mean": 41.932611985700056,
+    "sd": 15.599647748604223
+  },
+  "window_accounting": {
+    "legacy_windows": 8782,
+    "retained_unsplit_windows": 8731,
+    "train_windows": 6060,
+    "val_windows": 962,
+    "test_windows": 964
+  },
+  "chronological_windows.csv": {
+    "windows": 7986,
+    "groups": 42,
+    "shared_frames": 0
+  },
+  "temporal_block_windows.csv": {
+    "windows": 17400,
+    "groups": 126,
+    "shared_frames": 0
+  },
+  "ablation": {
+    "full": {
+      "mean": 86.34920634920636,
+      "sd": 3.622387765230711
+    },
+    "left_full": {
+      "mean": 60.357142857142854,
+      "sd": 8.414906867955931
+    },
+    "pressure_bilateral": {
+      "mean": 62.61904761904762,
+      "sd": 11.483005287416663
+    },
+    "right_full": {
+      "mean": 61.62698412698413,
+      "sd": 4.417078447410915
+    },
+    "shear_bilateral": {
+      "mean": 62.6984126984127,
+      "sd": 6.976908246297113
+    },
+    "left_pressure": {
+      "mean": 45.67460317460318,
+      "sd": 7.552411977758086
+    },
+    "left_shear": {
+      "mean": 50.11904761904762,
+      "sd": 6.910096461452326
+    },
+    "right_pressure": {
+      "mean": 42.698412698412696,
+      "sd": 5.607467216716095
+    },
+    "right_shear": {
+      "mean": 45.952380952380956,
+      "sd": 7.497543059392032
+    }
+  },
+  "scope": "Derived-record verification only; no retraining or acquisition authentication."
+}

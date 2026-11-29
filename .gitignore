@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/private/
+runs/
+checks/generated/
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.jpg
+*.mp4

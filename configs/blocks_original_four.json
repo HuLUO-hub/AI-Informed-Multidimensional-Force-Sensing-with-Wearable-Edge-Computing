@@ -1,0 +1,117 @@
+{
+  "protocol_name": "C1 strict repeated purged-block confirmatory modality ablation",
+  "protocol_version": "3.0",
+  "locked_date": "2026-08-06",
+  "status": "locked_before_training",
+  "scientific_questions": {
+    "primary_shear": "Does adding bilateral shear to bilateral pressure improve subject-specific gait classification?",
+    "primary_bilateral": "Does bilateral pressure+shear fusion improve performance relative to the average of matched unilateral pressure+shear models?"
+  },
+  "variants": {
+    "full": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "pressure_bilateral": [
+      0,
+      2
+    ],
+    "left_full": [
+      0,
+      1
+    ],
+    "right_full": [
+      2,
+      3
+    ]
+  },
+  "physical_channel_order": [
+    "left_pressure",
+    "left_shear",
+    "right_pressure",
+    "right_shear"
+  ],
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "repeats": [
+    {
+      "name": "R1",
+      "outer_test_position": 0,
+      "outer_validation_position": 3,
+      "initialization_seed": 31001
+    },
+    {
+      "name": "R2",
+      "outer_test_position": 1,
+      "outer_validation_position": 4,
+      "initialization_seed": 32001
+    },
+    {
+      "name": "R3",
+      "outer_test_position": 2,
+      "outer_validation_position": 5,
+      "initialization_seed": 33001
+    }
+  ],
+  "split": {
+    "assignment_unit": "complete temporal block within each subject and gait class",
+    "permutation_seed": 20260806,
+    "block_span_frames": 144,
+    "usable_frames_per_block": 120,
+    "purged_gap_frames": 24,
+    "window_size_frames": 24,
+    "window_stride_frames": 5,
+    "minimum_complete_blocks_per_subject_class": 5,
+    "position_rule": "outer positions are indexed modulo the number of complete blocks for that subject-class; with 5-8 blocks this preserves three distinct test blocks and three distinct validation blocks",
+    "test_blocks_distinct_across_repeats": true,
+    "validation_blocks_distinct_across_repeats": true,
+    "windows_created_after_block_assignment": true
+  },
+  "training": {
+    "architecture": "C1 four_branch_tcn",
+    "parameter_count": 34631,
+    "feature_mode": "rich16",
+    "normalization_fit": "training blocks only",
+    "selection_metric": "validation macro-F1",
+    "maximum_epochs": 100,
+    "early_stopping_patience": 20,
+    "test_used_for_model_selection": false,
+    "train_validation_refit": false,
+    "paired_initialization_and_batch_order_across_variants": true
+  },
+  "testing_gate": {
+    "rule": "No test inference until all 72 validation-selected checkpoints exist and pass the integrity audit",
+    "expected_checkpoints": 72,
+    "post_test_tuning_allowed": false
+  },
+  "execution": {
+    "parallel_shards": 3,
+    "sharding_unit": "subject-by-repeat cell; all four paired variants remain in the same shard",
+    "scientific_effect": "scheduling only; each run has an isolated deterministic seed and unchanged data/model protocol"
+  },
+  "statistics": {
+    "independent_unit": "subject",
+    "subject_count": 6,
+    "within_subject_aggregation": "mean across the three predefined repeats",
+    "primary_contrasts": [
+      "full - pressure_bilateral",
+      "full - mean(left_full, right_full)"
+    ],
+    "secondary_contrasts": [
+      "full - left_full",
+      "full - right_full"
+    ],
+    "primary_multiplicity": "Holm correction across the two primary contrasts",
+    "inference": "two-sided exact paired Wilcoxon signed-rank where supported; exact sign-flip enumeration also reported",
+    "seeds_or_repeats_counted_as_independent_samples": false
+  },
+  "interpretation_constraint": "The bilateral contrast supports benefit of bilateral feature fusion; it does not by itself establish a physiological coordination mechanism."
+}

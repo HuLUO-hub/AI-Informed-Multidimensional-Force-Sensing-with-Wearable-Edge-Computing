@@ -1,0 +1,9 @@
+item,status,required_action
+bout_seams,not_preserved_in_analysis_manifests,Recover from source files if possible; otherwise explicitly unknown
+training_acquisition_rate,unverified,Use acquisition timestamps; replay throughput is not acquisition rate
+out_of_range_force_fraction,not_computed,Compute from nonduplicated complete force sequences; do not infer from windows
+transition_frames,manual_label_changes_reported,Confirm actual exclusion or retention; reaction delay not measured
+reference_refresh,unverified,"Report actual implementation, not intended policy"
+raw_data_access,author_decision_needed,State actual access route without inventing privacy restrictions
+code_license,author_decision_needed,Confirm rights and select license before public release
+final_online_version,pending,Do not substitute earlier 20-minute 124.7-ms archive for later 1-hour 174.4-ms report

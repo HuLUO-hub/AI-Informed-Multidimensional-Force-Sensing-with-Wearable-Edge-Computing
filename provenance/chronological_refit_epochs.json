@@ -1,0 +1,30 @@
+{
+  "rule": "exact validation-selected best_epoch; original train+validation union; no early stopping; no scheduler",
+  "source_scope": "full-input condition only; obsolete refit ablations excluded",
+  "subjects": [
+    {
+      "subject": "S1",
+      "best_epoch": 29
+    },
+    {
+      "subject": "S2",
+      "best_epoch": 9
+    },
+    {
+      "subject": "S3",
+      "best_epoch": 18
+    },
+    {
+      "subject": "S4",
+      "best_epoch": 48
+    },
+    {
+      "subject": "S5",
+      "best_epoch": 15
+    },
+    {
+      "subject": "S6",
+      "best_epoch": 43
+    }
+  ]
+}
