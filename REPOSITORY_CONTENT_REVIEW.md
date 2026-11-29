@@ -2,11 +2,11 @@
 
 ## Useful reviewer-facing materials
 
-The supplement, per-participant/class counts, partition indices and seeds, original-versus-retained window accounting, participant-level predictions, paired effect summaries, model configurations and source hashes address the reviewer's requests for a documented analysis trail. The anonymous examples and one exported classifier additionally demonstrate data format and executable inference. They do not replace original acquisition logs or resolve missing bout boundaries.
+The per-participant/class counts, partition indices and seeds, original-versus-retained window accounting, participant-level predictions, paired effect summaries, model configurations and source hashes address the reviewer's requests for a documented analysis trail. The anonymous examples and one exported classifier additionally demonstrate data format and executable inference. They do not replace original acquisition logs or resolve missing bout boundaries.
 
 ## Internal working materials
 
-`author_input/` is for author completion, not a final scientific attachment. The Word supplement still has blanks. Keep these in the private working repository; prepare a separate finalized release when the missing information is resolved. No files have been deleted from the current repository.
+`author_input/` is for author completion, not a final scientific attachment. The Word supplement is maintained separately outside this repository. Keep these in the private working repository; prepare a separate finalized release when the missing information is resolved. Journal Word and narrative supplementary attachments have been removed from the current branch; numerical evidence is retained.
 
 ## Optional or unnecessary for the present sample release
 

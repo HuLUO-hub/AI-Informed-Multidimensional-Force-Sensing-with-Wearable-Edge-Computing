@@ -6,8 +6,6 @@ This repository contains supplementary analysis records for the minor revision: 
 
 ## Start here
 
-- [Word supplementary material](supplement/JBHI_Supplementary_Material.docx)
-- [Supplementary methods and evidence](supplement/SUPPLEMENTARY_MATERIAL.md)
 - [Author completion guide](author_input/填写说明.md)
 - [Data and code availability](DATA_AVAILABILITY.md)
 - [Reproduction guide](REPRODUCIBILITY.md)
@@ -17,7 +15,6 @@ This repository contains supplementary analysis records for the minor revision: 
 
 ## Structure
 
-`supplement/`: narrative supplement and frame/window tables.
 `splits/`: chronological boundaries/windows and temporal block assignments/windows.
 `results/`: archived predictions and participant-level results.
 `configs/`: portable C1 and block protocol configurations.
@@ -34,3 +31,5 @@ A bounded anonymous image/force sample and one ONNX classifier are included unde
 ## Release status
 
 AUTHOR_INPUT_NEEDED. Complete the forms and confirm data access and licensing before designating this package submission-ready. This repository is maintained as a private working version until missing author information is completed.
+
+Journal supplementary documents are maintained separately and are not distributed here. Numerical accounting remains available in `results/frame_window_counts.csv`.

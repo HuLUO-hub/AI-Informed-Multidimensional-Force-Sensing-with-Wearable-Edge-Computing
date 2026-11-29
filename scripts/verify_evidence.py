@@ -22,7 +22,7 @@ def main():
         assert len(rows) == expected_n and len(groups) == 6
         assert abs(st.mean(values) - expected_mean) < 1e-8
         report[name] = dict(n=len(rows), correct=sum(map(sum, groups.values())), mean=st.mean(values), sd=st.stdev(values))
-    counts = read('supplement/tables/S1_frame_window_counts.csv')
+    counts = read('results/frame_window_counts.csv')
     totals = {k: sum(int(r[k]) for r in counts) for k in ['legacy_windows', 'retained_unsplit_windows', 'train_windows', 'val_windows', 'test_windows']}
     assert list(totals.values()) == [8782, 8731, 6060, 962, 964]
     report['window_accounting'] = totals
