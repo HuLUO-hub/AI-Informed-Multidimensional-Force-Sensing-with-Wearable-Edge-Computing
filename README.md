@@ -1,3 +1,5 @@
+![Graphical abstract](assets/graphical-abstract.jpg)
+
 # AI-Informed Multidimensional Force Sensing with Wearable Edge Computing
 
 Public research materials for personalized gait recognition and regional load monitoring: an anonymized single-participant demonstration, classifier code and an exported model, together with archived evaluation and data-partition records.
