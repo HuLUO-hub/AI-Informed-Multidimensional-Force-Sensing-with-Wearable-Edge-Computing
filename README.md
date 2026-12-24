@@ -2,7 +2,9 @@
 
 # AI-Informed Multidimensional Force Sensing with Wearable Edge Computing
 
-Public research materials for personalized gait recognition and regional load monitoring: an anonymized single-participant demonstration, classifier code and an exported model, together with archived evaluation and data-partition records.
+[Article and citation](#publication-and-citation) · [Supplementary PDF](supplementary/JBHI_3767094_Supplementary_Material.pdf) · [Reproduction guide](REPRODUCIBILITY.md)
+
+Run the [S1 classifier](#run-the-s1-classifier) on saved bilateral force samples or [recompute the study results](#verify-archived-evaluation-records) from archived predictions. The latter requires only Python.
 
 ## Single-participant example (S1)
 
@@ -27,12 +29,12 @@ The 96 JPEG images contain internal tactile sensor texture at 400 x 400 pixels. 
 
 ## Run the S1 classifier
 
-Use Python 3.10 or later. Clone this repository (or download and extract its ZIP), then run from the repository root:
+Use Python 3.11 or 3.12 in a fresh virtual environment. Clone this repository (or download and extract its ZIP), then run from the repository root:
 
 ```bash
 git clone https://github.com/HuLUO-hub/AI-Informed-Multidimensional-Force-Sensing-with-Wearable-Edge-Computing.git
 cd AI-Informed-Multidimensional-Force-Sensing-with-Wearable-Edge-Computing
-python -m pip install numpy==1.26.4 onnxruntime==1.24.3
+python -m pip install -r requirements-example.txt
 python scripts/run_example_classifier.py
 ```
 
@@ -77,7 +79,7 @@ These short excerpts may have contributed to training. Running them verifies mod
 
 The C1 configuration specifies branch widths 16 and 32, kernel size 3 and mean pooling. The corresponding PyTorch architecture has 34,631 trainable parameters. The supplied S1 ONNX file is an archived personalized chronological-refit deployment export; it must be used with its accompanying feature statistics.
 
-Full retraining requires the original curated participant data and adapted filesystem paths. The demonstration CSV is not a replacement for the complete training/validation/test data, and no resumable PyTorch checkpoint is included. The archived training workflows have not been rerun end to end as part of this repository check. See the [reproduction guide](REPRODUCIBILITY.md).
+Full retraining requires the original curated participant data and adapted filesystem paths. The demonstration CSV is not a replacement for the complete training/validation/test data, and no resumable PyTorch checkpoint is included. See the [reproduction guide](REPRODUCIBILITY.md).
 
 ## Verify archived evaluation records
 
@@ -85,7 +87,7 @@ Full retraining requires the original curated participant data and adapted files
 python scripts/verify_evidence.py
 ```
 
-This standard-library-only script recomputes archived prediction summaries, checks window counts and checks raw-frame disjointness of the stored partition indices. It writes `provenance/verification.json`. It does not measure temporal autocorrelation, recover lost bout boundaries or independently validate acquisition records.
+This standard-library-only script recomputes archived prediction summaries, checks window counts and checks raw-frame disjointness of the stored partition indices. It also verifies the example files and compares the results with [the archived report](provenance/verification.json). It does not measure temporal autocorrelation, recover lost bout boundaries or independently validate acquisition records.
 
 | Folder | Purpose |
 | --- | --- |
@@ -94,20 +96,19 @@ This standard-library-only script recomputes archived prediction summaries, chec
 | `splits/` | Curated-sequence partition boundaries and window indices |
 | `results/` | Archived predictions and participant-level summaries |
 | `provenance/` | Source inventories, refit records and file checksums |
-| `author_input/` | Historical author-completion forms; placeholders are not confirmed experimental metadata |
+| [Supplementary material](#supplementary-material) | Study protocol, evaluation details and additional results (PDF) |
 
-## Verification and availability
+## Results from archived predictions
 
-Checked on 2026-12-05 using local files whose Git blob hashes matched the corresponding GitHub files:
+The verification script computes accuracy for each participant and reports the mean and sample standard deviation across six participants. For repeated blocks, it averages the three repeats within each participant first.
 
-- All 140 S1 demonstration predictions matched the reference predictions.
-- All 96 image byte hashes matched the manifest, and all 48 image-pair records matched force entries by participant, class and archive index.
-- The ONNX SHA-256 matched the model card, and its input/output shapes matched the preprocessing and class definitions.
-- The archived evidence verification script passed. Training-source syntax was checked; full retraining and image-to-force validation were not performed.
+| Evaluation | Mean accuracy ± SD | Source |
+| --- | --- | --- |
+| Personalized chronological holdout | 93.28% ± 4.08% | [964 predictions](results/subject_specific_predictions.csv) |
+| Repeated temporal blocks, all four force channels | 86.35% ± 3.62% | [Nine conditions](results/nine_condition_summary.csv) |
+| Leave-one-subject-out | 41.93% ± 15.60% | [Six folds](results/loso_fold_metrics.csv) |
 
-This is a **public example and archived-evidence repository**, not a release of all participant recordings or all experiments from subsequent manuscript revisions. S1–S6 are analysis aliases; do not infer demographic participant identities from their numbering. Original participant folder names are not part of the example.
-
-Complete raw recordings, full training checkpoints and raw streams from supplemental online tests are not included. See the [supplementary material](#supplementary-material) for additional methods and results. See [data availability](DATA_AVAILABILITY.md) and [license status](LICENSE_NOTICE.md). Public visibility does not itself grant an open-source or data-reuse license; no license has yet been selected.
+The [reproduction guide](REPRODUCIBILITY.md) explains how to inspect the splits and train with compatible data. See [data availability](DATA_AVAILABILITY.md) for coverage and limitations and [license status](LICENSE_NOTICE.md) for reuse information.
 
 ## Publication and citation
 

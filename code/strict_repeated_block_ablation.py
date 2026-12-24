@@ -54,7 +54,6 @@ SOURCE_FILES = (
     "losses.py",
     "metrics.py",
     "train_personalized.py",
-    "config_v2_c1_class_balanced.yaml",
 )
 
 
@@ -364,6 +363,7 @@ def initialize_output(output: Path, cfg_path: Path, protocol_path: Path, protoco
         snapshot = output / "source_snapshot"
         snapshot.mkdir(parents=True, exist_ok=False)
         shutil.copy2(Path(__file__).resolve(), snapshot / Path(__file__).name)
+        shutil.copy2(cfg_path.resolve(), snapshot / cfg_path.name)
         shutil.copy2(protocol_path.resolve(), snapshot / protocol_path.name)
         for name in SOURCE_FILES:
             shutil.copy2(CODE_DIR / name, snapshot / name)
@@ -841,8 +841,8 @@ def phase_summarize(cfg, protocol, output):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--phase", required=True, choices=("plan", "train", "audit", "test", "summarize"))
-    parser.add_argument("--config", default=str(CODE_DIR / "config_v2_c1_class_balanced.yaml"))
-    parser.add_argument("--protocol", default=str(HERE / "STRICT_REPEATED_BLOCK_ABLATION_PROTOCOL.json"))
+    parser.add_argument("--config", default=str(HERE.parent / "configs" / "c1.yaml"))
+    parser.add_argument("--protocol", default=str(HERE.parent / "configs" / "blocks_original_four.json"))
     parser.add_argument("--output", required=True)
     parser.add_argument("--shard-index", type=int, default=0)
     parser.add_argument("--num-shards", type=int, default=1)

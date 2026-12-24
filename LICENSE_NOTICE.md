@@ -1,3 +1,3 @@
 # License status
 
-No software or data license has been selected by the authors yet. This package does not grant an open-source or participant-data license. Confirm ownership and select appropriate terms before public release.
+This repository does not specify a software or data license. Public access alone does not grant permission to redistribute the code, model, participant data or publication materials. The article and its supplementary material remain subject to their applicable publication terms.

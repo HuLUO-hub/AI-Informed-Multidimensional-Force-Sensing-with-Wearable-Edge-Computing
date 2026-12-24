@@ -471,7 +471,7 @@ def write_test_summary(results, root):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--config", default="config_personalized.yaml")
+    parser.add_argument("--config", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "configs", "c1.yaml"))
     parser.add_argument("--subject", default=None)
     mode_group = parser.add_mutually_exclusive_group()
     mode_group.add_argument("--validation-only", action="store_true")
