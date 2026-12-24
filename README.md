@@ -107,4 +107,32 @@ Checked on 2026-12-05 using local files whose Git blob hashes matched the corres
 
 This is a **public example and archived-evidence repository**, not a release of all participant recordings or all experiments from subsequent manuscript revisions. S1–S6 are analysis aliases; do not infer demographic participant identities from their numbering. Original participant folder names are not part of the example.
 
-Complete raw recordings, full training checkpoints and raw streams from supplemental online tests are not included. Journal supplementary documents are maintained separately from the current file tree. See [data availability](DATA_AVAILABILITY.md) and [license status](LICENSE_NOTICE.md). Public visibility does not itself grant an open-source or data-reuse license; no license has yet been selected.
+Complete raw recordings, full training checkpoints and raw streams from supplemental online tests are not included. See the [supplementary material](#supplementary-material) for additional methods and results. See [data availability](DATA_AVAILABILITY.md) and [license status](LICENSE_NOTICE.md). Public visibility does not itself grant an open-source or data-reuse license; no license has yet been selected.
+
+## Publication and citation
+
+Accepted for publication in the *IEEE Journal of Biomedical and Health Informatics* (JBHI).
+
+H. Luo, Z. Wang, Y. Ma, F. Wang, Q. Huang, J. Li, X. Ma, and W.-M. Chen, “AI-Informed Multidimensional Force Sensing with Wearable Edge Computing for Personalized Gait Recognition and Regional Load Monitoring,” *IEEE Journal of Biomedical and Health Informatics*, accepted for publication, doi: [10.1109/JBHI.2026.3767094](https://doi.org/10.1109/JBHI.2026.3767094).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{Luo2026Gait,
+  author  = {Luo, Hu and Wang, Zesheng and Ma, Yuxin and Wang, Fanjie and Huang, Qiuhui and Li, Jiewen and Ma, Xin and Chen, Wen-Ming},
+  title   = {{AI}-Informed Multidimensional Force Sensing with Wearable Edge Computing for Personalized Gait Recognition and Regional Load Monitoring},
+  journal = {IEEE Journal of Biomedical and Health Informatics},
+  year    = {2026},
+  note    = {Accepted for publication},
+  doi     = {10.1109/JBHI.2026.3767094}
+}
+```
+
+</details>
+
+## Supplementary material
+
+[View the supplementary material (PDF, 10 pages)](supplementary/JBHI_3767094_Supplementary_Material.pdf)
+
+Sections S1–S8 describe the participants, task annotations, data provenance and evaluation protocols. They also report personalization and ablation results, online timing, sustained operation and calibration-range checks, and explain how to access the data and code.
