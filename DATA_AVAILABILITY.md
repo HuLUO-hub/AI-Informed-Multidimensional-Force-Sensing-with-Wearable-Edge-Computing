@@ -10,6 +10,10 @@ The [supplementary material](supplementary/JBHI_3767094_Supplementary_Material.p
 | Evaluation | [Predictions](results/), [partitions](splits/) and [provenance](provenance/) | Six analysis aliases. S1–S6 do not identify demographic rows by number. |
 | Training | [Code](code/) and [configurations](configs/) | Full retraining requires the curated force files and compatible dependencies. |
 
-Complete recordings, image-to-force weights and resumable training checkpoints are outside this release. Online deployment images were processed in rolling buffers and discarded after inference. The shared examples come from offline recordings.
+The [S1 excerpts](examples/S1_force_sequences.csv) illustrate the channel order, units and windowing procedure for the gait classifier. The full participant force sequences and resumable checkpoints are outside the scope of this release. The [archived predictions](results/) and [split indices](splits/) support verification of the reported classification results.
+
+The classifier takes estimated forces as input. Calibration of the tactile sensors and estimation of force from images are separate upstream tasks. The calibration model and its weights are outside the scope of this repository.
+
+Online deployment images were processed in rolling buffers and discarded after inference. The shared examples come from offline recordings.
 
 In [frame_window_counts.csv](results/frame_window_counts.csv), `unknown` means the original acquisition count cannot be determined from the distributed records. Archived aligned frames and retained frames are separate measured counts. Saved indices do not identify trial boundaries, sampling intervals or independent sessions.
