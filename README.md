@@ -108,7 +108,7 @@ The verification script computes accuracy for each participant and reports the m
 | Repeated temporal blocks, all four force channels | 86.35% ± 3.62% | [Nine conditions](results/nine_condition_summary.csv) |
 | Leave-one-subject-out | 41.93% ± 15.60% | [Six folds](results/loso_fold_metrics.csv) |
 
-The [reproduction guide](REPRODUCIBILITY.md) explains how to inspect the splits and train with compatible data. See [data availability](DATA_AVAILABILITY.md) for coverage and limitations and [license status](LICENSE_NOTICE.md) for reuse information.
+The [reproduction guide](REPRODUCIBILITY.md) explains how to inspect the splits and train with compatible data. See [data availability](DATA_AVAILABILITY.md) for coverage and limitations.
 
 ## Publication and citation
 
@@ -137,3 +137,7 @@ H. Luo, Z. Wang, Y. Ma, F. Wang, Q. Huang, J. Li, X. Ma, and W.-M. Chen, “AI-I
 [View the supplementary material (PDF, 10 pages)](supplementary/JBHI_3767094_Supplementary_Material.pdf)
 
 Sections S1–S8 describe the participants, task annotations, data provenance and evaluation protocols. They also report personalization and ablation results, online timing, sustained operation and calibration-range checks, and explain how to access the data and code.
+
+## License
+
+The original source code in [code/](code/LICENSE) and [scripts/](scripts/LICENSE) is available under the MIT License. Data, model weights, figures and publication materials are outside its scope. See [licensing and reuse](LICENSE_NOTICE.md).
